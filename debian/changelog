@@ -1,3 +1,40 @@
+angular.js (1.8.2-2deepin5) unstable; urgency=medium
+
+  * Fix CVE-2025-4690: ReDoS vulnerability in linky filter URL detection
+    regex
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 28 May 2026 03:21:40 +0800
+
+angular.js (1.8.2-2deepin4) unstable; urgency=medium
+
+  * Fix CVE-2025-2336: Improper sanitization of href/xlink:href in SVG
+    <image> in ngSanitize module allows Content Spoofing
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 28 May 2026 03:21:03 +0800
+
+angular.js (1.8.2-2deepin3) unstable; urgency=medium
+
+  * Fix CVE-2025-0716: Improper sanitization of href/xlink:href in SVG
+    <image> elements allows Content Spoofing
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 28 May 2026 03:20:43 +0800
+
+angular.js (1.8.2-2deepin2) unstable; urgency=medium
+
+  * Fix CVE-2024-8373: Improper sanitization of srcset attribute in
+    <source> HTML elements allows Content Spoofing
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 28 May 2026 03:20:22 +0800
+
+angular.js (1.8.2-2deepin1) unstable; urgency=medium
+
+  * Fix CVE-2024-8372: Improper sanitization of srcset attribute in
+    AngularJS allows bypassing image source restrictions (backport of
+    upstream ReDoS and srcset sanitization fix, also addresses CVE-2024-
+    21490)
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 28 May 2026 03:20:02 +0800
+
 angular.js (1.8.2-2) unstable; urgency=medium
 
   * Change build dependency to uglifyjs (closes: #979889).

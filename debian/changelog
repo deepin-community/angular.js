@@ -1,3 +1,10 @@
+angular.js (1.8.2-2deepin5) unstable; urgency=medium
+
+  * Fix CVE-2025-4690: ReDoS vulnerability in linky filter URL detection
+    regex
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 28 May 2026 03:21:40 +0800
+
 angular.js (1.8.2-2deepin4) unstable; urgency=medium
 
   * Fix CVE-2025-2336: Improper sanitization of href/xlink:href in SVG
